@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Area51Elevator", "Elevator for Base “Area 51” - Exam project\Area51Elevator.csproj", "{D2EB3A82-73E0-42F3-9D32-053B5822C64F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D2EB3A82-73E0-42F3-9D32-053B5822C64F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D2EB3A82-73E0-42F3-9D32-053B5822C64F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D2EB3A82-73E0-42F3-9D32-053B5822C64F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D2EB3A82-73E0-42F3-9D32-053B5822C64F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2EBFBE39-71F6-45AD-99EC-14194FA057AF}
+	EndGlobalSection
+EndGlobal

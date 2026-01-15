@@ -1,0 +1,14 @@
+C:\Users\User\Videos\C#\Elevator for Base “Area 51” - Exam project\Elevator for Base “Area 51” - Exam project\obj\Debug\net8.0\Area51Elevator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Videos\C#\Elevator for Base “Area 51” - Exam project\Elevator for Base “Area 51” - Exam project\obj\Debug\net8.0\Area51Elevator.AssemblyInfoInputs.cache
+C:\Users\User\Videos\C#\Elevator for Base “Area 51” - Exam project\Elevator for Base “Area 51” - Exam project\obj\Debug\net8.0\Area51Elevator.AssemblyInfo.cs
+C:\Users\User\Videos\C#\Elevator for Base “Area 51” - Exam project\Elevator for Base “Area 51” - Exam project\obj\Debug\net8.0\Area51Elevator.csproj.CoreCompileInputs.cache
+C:\Users\User\Videos\C#\Elevator for Base “Area 51” - Exam project\Elevator for Base “Area 51” - Exam project\bin\Debug\net8.0\Area51Elevator.exe
+C:\Users\User\Videos\C#\Elevator for Base “Area 51” - Exam project\Elevator for Base “Area 51” - Exam project\bin\Debug\net8.0\Area51Elevator.deps.json
+C:\Users\User\Videos\C#\Elevator for Base “Area 51” - Exam project\Elevator for Base “Area 51” - Exam project\bin\Debug\net8.0\Area51Elevator.runtimeconfig.json
+C:\Users\User\Videos\C#\Elevator for Base “Area 51” - Exam project\Elevator for Base “Area 51” - Exam project\bin\Debug\net8.0\Area51Elevator.dll
+C:\Users\User\Videos\C#\Elevator for Base “Area 51” - Exam project\Elevator for Base “Area 51” - Exam project\bin\Debug\net8.0\Area51Elevator.pdb
+C:\Users\User\Videos\C#\Elevator for Base “Area 51” - Exam project\Elevator for Base “Area 51” - Exam project\obj\Debug\net8.0\Area51Elevator.dll
+C:\Users\User\Videos\C#\Elevator for Base “Area 51” - Exam project\Elevator for Base “Area 51” - Exam project\obj\Debug\net8.0\refint\Area51Elevator.dll
+C:\Users\User\Videos\C#\Elevator for Base “Area 51” - Exam project\Elevator for Base “Area 51” - Exam project\obj\Debug\net8.0\Area51Elevator.pdb
+C:\Users\User\Videos\C#\Elevator for Base “Area 51” - Exam project\Elevator for Base “Area 51” - Exam project\obj\Debug\net8.0\Area51Elevator.genruntimeconfig.cache
+C:\Users\User\Videos\C#\Elevator for Base “Area 51” - Exam project\Elevator for Base “Area 51” - Exam project\obj\Debug\net8.0\ref\Area51Elevator.dll
